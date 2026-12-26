@@ -1,16 +1,12 @@
 class Solution(object):
     def findMaxConsecutiveOnes(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: int
-        """
-        max1=0;
+        maxcou=0;
         count=0;
-        for num in nums:
-            if num==1:
-                count+=1;
-                max1=max(max1,count);
-            else:
+        for ele in nums:
+            if ele==0:
+                maxcou=max(count,maxcou);
                 count=0;
-        return max1;
+            else:
+                count+=1;
+        return max(maxcou,count);
         
