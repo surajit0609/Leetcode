@@ -1,13 +1,10 @@
 class Solution(object):
     def missingNumber(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: int
-        """
         n=len(nums);
-        sum=0;
-        for el in nums:
-            sum+=el;
-        sum2=n*(n+1)/2;
-        return sum2-sum
+        if n==0:
+            return 0;
+        sum1=0;
+        for ele in nums:
+            sum1+=ele;
+        return n*(n+1)//2 -(sum1);
         
